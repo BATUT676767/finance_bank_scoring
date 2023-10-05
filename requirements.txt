@@ -1,0 +1,6 @@
+pandas==2.3.3
+pyxlsb==1.0.10
+scikit-learn==1.7.2
+xgboost==3.2.0
+matplotlib==3.10.6
+notebook==7.4.5
